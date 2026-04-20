@@ -1,0 +1,6 @@
+[submodule "3d/llm-wiki-agent"]
+	path = 3d/llm-wiki-agent
+#	url = https://github.com/SamurAIGPT/llm-wiki-agent.git
+	url = git@github.com:knebekaizer/llm-wiki-agent.git
+	branch = my/schema
+	update = rebase
