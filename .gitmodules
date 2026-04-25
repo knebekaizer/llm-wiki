@@ -1,0 +1,5 @@
+[submodule "llm-wiki-agent"]
+	path = .llm-wiki-agent
+	url = git@github.com:knebekaizer/llm-wiki-agent.git
+	branch = my/schema
+	update = merge

@@ -1,14 +1,14 @@
 # Karpathy LLM Wiki Workspace
 
-This repository is a personal LLM wiki workspace. The reusable workflow, prompts, and automation live in the vendored submodule at [`3d/llm-wiki-agent`](3d/llm-wiki-agent).
+This repository is a personal LLM wiki workspace. The reusable workflow, prompts, and automation live in the vendored submodule at [`.llm-wiki-agent`](.llm-wiki-agent).
 
 ## Structure
 
 - `raw/` — immutable source documents
 - `wiki/` — compiled wiki pages maintained by the agent
 - `graph/` — generated graph artifacts
-- `tools/` — compatibility symlink to `3d/llm-wiki-agent/tools`
-- `3d/llm-wiki-agent/` — canonical workflow repo, tracked as a submodule
+- `tools/` — compatibility symlink to `.llm-wiki-agent/tools`
+- `.llm-wiki-agent/` — canonical workflow repo, tracked as a submodule
 
 ## Instruction Files
 
@@ -18,14 +18,14 @@ The root instruction files are thin adapters:
 - [`CLAUDE.md`](CLAUDE.md)
 - [`GEMINI.md`](GEMINI.md)
 
-They direct the agent to use the canonical workflow definitions in `3d/llm-wiki-agent/` while operating on the root workspace data.
+They direct the agent to use the canonical workflow definitions in `.llm-wiki-agent/` while operating on the root workspace data.
 
 ## Workflow Changes
 
 Make workflow changes inside the submodule:
 
 ```bash
-cd 3d/llm-wiki-agent
+cd .llm-wiki-agent
 git status
 ```
 
